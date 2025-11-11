@@ -1,3 +1,4 @@
 flask
-openai
+gunicorn
+openai>=2.0
 python-dotenv
